@@ -123,7 +123,7 @@ Additionally, it uses <a href="https://v2.tauri.app">Tauri</a> to work as a desk
 
 <br>
 
-## AI Transparency
+## AI Disclosure
 
 AI has been used to draft the UI (design only), generate the GitHub workflows, colour palettes for the themes (except for Default and Evil Calamity), rough draft for LICENSES.md, and to guide with Tauri integration.
 
