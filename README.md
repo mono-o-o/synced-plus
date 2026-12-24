@@ -4,7 +4,7 @@
 
 A minimal, completely local, cross-platform, and browser-compatible Enhanced LRC creator. Import your audio and optional LRC/TXT/SRT and start syncing lyrics line-by-line or word-by-word.
 
-> synced+ is currently undergoing a design and code overhaul. Workflow should remain very similar.
+> synced+ is currently undergoing a design and code overhaul. Workflow should remain very similar. (this'll take a while, my backups were corrupted when i switched distros LMAO)
 
 <br>
 
@@ -125,7 +125,7 @@ Additionally, it uses <a href="https://v2.tauri.app">Tauri</a> to work as a desk
 
 ## AI Transparency
 
-AI has been used to generate the GitHub workflows, colour palettes for the themes (except for Default and Evil Calamity), rough draft for LICENSES.md, and to guide with Tauri integration.
+AI has been used to draft the UI (design only), generate the GitHub workflows, colour palettes for the themes (except for Default and Evil Calamity), rough draft for LICENSES.md, and to guide with Tauri integration.
 
 <br>
 
